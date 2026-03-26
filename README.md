@@ -1,0 +1,1 @@
+# All-10-mini-projects-of-Javascript-Assignment-
