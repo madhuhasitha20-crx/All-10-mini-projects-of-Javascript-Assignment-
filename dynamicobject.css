@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1c1f26, #2c3e50, #34495e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #fdf6ec;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.card {
+  background: #232931;
+  border: 2px solid #00adb5;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 173, 181, 0.18);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(255, 183, 77, 0.18);
+}
+
+h1 {
+  text-align: center;
+  color: #ffd369;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.tagline {
+  text-align: center;
+  color: #fdf6ec;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.object-box,
+.result-box {
+  background: #2f3640;
+  border-left: 6px solid #ff7f50;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.object-box h2,
+.result-box h3 {
+  color: #00adb5;
+  margin-bottom: 12px;
+}
+
+pre {
+  color: #fdf6ec;
+  font-size: 1rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #00adb5;
+  border-radius: 14px;
+  background: #1b1f24;
+  color: #fdf6ec;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ffd369;
+  box-shadow: 0 0 10px rgba(255, 211, 105, 0.4);
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+button {
+  flex: 1;
+  min-width: 150px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-btn {
+  background: #00adb5;
+  color: #1c1f26;
+}
+
+.update-btn {
+  background: #ffd369;
+  color: #1c1f26;
+}
+
+.delete-btn {
+  background: #ff7f50;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.04);
+  opacity: 0.95;
+}
+
+#message {
+  color: #fdf6ec;
+  font-weight: 500;
+  line-height: 1.6;
+}

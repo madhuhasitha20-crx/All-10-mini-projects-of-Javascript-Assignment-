@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b132b, #1c2541, #3a506b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #f5f7fa;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.bill-card {
+  background: #16213e;
+  border: 2px solid #00e676;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 230, 118, 0.18);
+  transition: 0.3s ease;
+}
+
+.bill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(255, 193, 7, 0.18);
+}
+
+h1 {
+  text-align: center;
+  color: #ffca28;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.tagline {
+  text-align: center;
+  color: #e0f7fa;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.tariff-box,
+.result-box {
+  background: #1f4068;
+  border-left: 6px solid #00e676;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.tariff-box h2,
+.result-box h3 {
+  color: #ffca28;
+  margin-bottom: 12px;
+}
+
+.tariff-box p,
+.result-box p {
+  margin: 10px 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.input-section {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #00e676;
+  border-radius: 14px;
+  background: #0f172a;
+  color: #f5f7fa;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ffca28;
+  box-shadow: 0 0 10px rgba(255, 202, 40, 0.4);
+}
+
+.button-group {
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #00e676, #ffca28);
+  color: #0b132b;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
+}
+
+#message {
+  color: #f5f7fa;
+  font-weight: 500;
+}

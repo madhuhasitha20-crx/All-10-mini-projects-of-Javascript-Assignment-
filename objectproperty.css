@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #16161a, #2b2d42, #3a506b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #fffaf0;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.card {
+  background: #1f2235;
+  border: 2px solid #ff7aa2;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(255, 122, 162, 0.18);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(0, 255, 255, 0.18);
+}
+
+h1 {
+  text-align: center;
+  color: #7df9ff;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.tagline {
+  text-align: center;
+  color: #fffaf0;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.object-box,
+.result-box {
+  background: #2c314c;
+  border-left: 6px solid #7df9ff;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.object-box h2,
+.result-box h3 {
+  color: #ffb3c6;
+  margin-bottom: 12px;
+}
+
+.object-box p,
+.result-box p {
+  margin: 10px 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.button-group {
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #ff7aa2, #7df9ff);
+  color: #16161a;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
+}
+
+#message {
+  color: #fffaf0;
+  font-weight: 500;
+}

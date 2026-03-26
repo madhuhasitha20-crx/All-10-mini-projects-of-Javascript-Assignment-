@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Account Simulator</title>
+  <link rel="stylesheet" href="bankaccountsimulator.css">
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="bank-card">
+      <h1>🏦 Bank Account Simulator</h1>
+      <p class="tagline">Manage deposits, withdrawals and balance instantly</p>
+
+      <div class="account-info">
+        <h2>Account Details</h2>
+        <p><strong>Name:</strong> <span id="accountName"></span></p>
+        <p><strong>Balance:</strong> ₹<span id="accountBalance"></span></p>
+      </div>
+
+      <div class="input-section">
+        <input type="number" id="amount" placeholder="Enter amount">
+      </div>
+
+      <div class="button-group">
+        <button class="deposit-btn" onclick="deposit()">Deposit</button>
+        <button class="withdraw-btn" onclick="withdrawMoney()">Withdraw</button>
+        <button class="balance-btn" onclick="checkBalance()">Check Balance</button>
+      </div>
+
+      <div class="status-box">
+        <h3>Transaction Status</h3>
+        <p id="message">No transaction performed yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="bankaccountsimulator.js"></script>
+</body>
+</html>

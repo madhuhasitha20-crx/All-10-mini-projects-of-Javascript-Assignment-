@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #2c2f38, #3a3f47);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #f8f3e6;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.bank-card {
+  background: #252932;
+  border: 2px solid #4ef0b7;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(78, 240, 183, 0.18);
+  transition: 0.3s ease;
+}
+
+.bank-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(255, 127, 80, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #4ef0b7;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.tagline {
+  text-align: center;
+  color: #f8f3e6;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.account-info,
+.status-box {
+  background: #313641;
+  border-left: 6px solid #ff7f50;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.account-info h2,
+.status-box h3 {
+  color: #ffb86b;
+  margin-bottom: 12px;
+}
+
+.account-info p,
+.status-box p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+#accountBalance {
+  color: #4ef0b7;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.input-section {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #4ef0b7;
+  border-radius: 14px;
+  background: #1d2027;
+  color: #f8f3e6;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ff7f50;
+  box-shadow: 0 0 10px rgba(255, 127, 80, 0.4);
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+button {
+  flex: 1;
+  min-width: 120px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.deposit-btn {
+  background: #4ef0b7;
+  color: #1f1c2c;
+}
+
+.withdraw-btn {
+  background: #ff7f50;
+  color: white;
+}
+
+.balance-btn {
+  background: #ffb86b;
+  color: #1f1c2c;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.92;
+}
+
+#message {
+  color: #f8f3e6;
+  font-weight: 500;
+}

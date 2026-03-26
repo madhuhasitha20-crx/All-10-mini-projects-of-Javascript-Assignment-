@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bill Calculator</title>
+  <link rel="stylesheet" href="bill.css">
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="bill-card">
+      <h1>🛍 Shopping Bill Calculator</h1>
+      <p class="tagline">Calculate total bill, discount and final amount</p>
+
+      <div class="items-box">
+        <h2>Purchased Items</h2>
+        <p><strong>Pen:</strong> ₹<span id="penPrice"></span></p>
+        <p><strong>Notebook:</strong> ₹<span id="notebookPrice"></span></p>
+        <p><strong>Bag:</strong> ₹<span id="bagPrice"></span></p>
+      </div>
+
+      <div class="button-group">
+        <button class="total-btn" onclick="showTotal()">Calculate Total</button>
+        <button class="discount-btn" onclick="showDiscount()">Apply 10% Discount</button>
+        <button class="final-btn" onclick="showFinal()">Final Amount</button>
+      </div>
+
+      <div class="result-box">
+        <h3>Bill Summary</h3>
+        <p id="message">Click a button to calculate bill details.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="bill.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electricity Bill Calculator</title>
+  <link rel="stylesheet" href="elictricitybill.css">
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="bill-card">
+      <h1>⚡ Electricity Bill Calculator</h1>
+      <p class="tagline">Calculate bill based on unit consumption</p>
+
+      <div class="tariff-box">
+        <h2>Tariff Rules</h2>
+        <p>0 – 100 units → ₹5 per unit</p>
+        <p>101 – 200 units → ₹7 per unit</p>
+        <p>200+ units → ₹10 per unit</p>
+      </div>
+
+      <div class="input-section">
+        <input type="number" id="unitsInput" placeholder="Enter units consumed">
+      </div>
+
+      <div class="button-group">
+        <button onclick="calculateBill()">Calculate Bill</button>
+      </div>
+
+      <div class="result-box">
+        <h3>Bill Result</h3>
+        <p id="message">Enter units and click calculate.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="elictricitybill.js"></script>
+</body>
+</html>
